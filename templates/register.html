@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Student Registration Form</h2>
+  <form method="POST">
+    {{ form.hidden_tag() }}
+    <p>{{ form.fullname.label }}<br>{{ form.fullname(size=40) }}</p>
+    <p>{{ form.email.label }}<br>{{ form.email(size=40) }}</p>
+    <p>{{ form.phone.label }}<br>{{ form.phone(size=20) }}</p>
+    <p>{{ form.address.label }}<br>{{ form.address(size=60) }}</p>
+    <p>{{ form.course.label }}<br>{{ form.course() }}</p>
+    <p>{{ form.submit() }}</p>
+  </form>
+{% endblock %}
